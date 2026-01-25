@@ -94,4 +94,3 @@ After running the automation script, you will get:
 Database configuration can be modified in `database/db_config.py`:
 - Default: SQLite (`sqlite:///audit.db`)
 - For PostgreSQL: `postgresql://user:password@localhost/dbname`
-
