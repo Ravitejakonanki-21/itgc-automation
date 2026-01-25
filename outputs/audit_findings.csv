@@ -1,0 +1,6 @@
+control_name,user_id,system,severity,finding_date,status
+Missing Access Approval,U003,HRApp,High,2026-01-25,Open
+Missing Access Approval,U004,SalesApp,High,2026-01-25,Open
+Inactive Admin Account,U003,HRApp,Medium,2026-01-25,Open
+Excessive Privilege Conflict,U001,FinanceApp,High,2026-01-25,Open
+Excessive Privilege Conflict,U003,HRApp,High,2026-01-25,Open

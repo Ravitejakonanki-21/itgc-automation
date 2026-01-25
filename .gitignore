@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs (keep CSV but ignore other temp files)
+outputs/*.tmp
+outputs/*.log
+
+# Power BI (optional - uncomment if you don't want to commit PBIX files)
+# powerbi/*.pbix
+
+# Environment variables
+.env
+.env.local
+

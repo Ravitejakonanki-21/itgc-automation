@@ -1,0 +1,6 @@
+user_id,role,system,last_login
+U001,Admin,FinanceApp,2026-01-10
+U002,User,HRApp,2026-01-15
+U003,Admin,HRApp,2025-10-01
+U004,User,SalesApp,2026-01-18
+
